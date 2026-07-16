@@ -1,0 +1,314 @@
+/* ==========================================
+   Desktop XL (1600px+)
+========================================== */
+
+@media (min-width: 1600px) {
+  .ai-mega,
+  .services-mega,
+  .industries-mega,
+  .d365-mega,
+  .insights-mega,
+  .about-mega {
+    grid-template-columns: 380px 1fr 380px;
+  }
+}
+
+/* ==========================================
+   Desktop
+========================================== */
+
+@media (max-width: 1400px) {
+  .header .navbar {
+    max-width: 1300px;
+
+    padding: 0 30px;
+  }
+
+  .logo img {
+    width: 180px;
+  }
+
+  .nav {
+    gap: 20px;
+  }
+
+  .nav-link {
+    font-size: 15px;
+  }
+
+  .contact-btn {
+    width: 130px;
+
+    font-size: 16px;
+  }
+
+  .ai-mega,
+  .services-mega,
+  .industries-mega,
+  .d365-mega {
+    grid-template-columns: 320px 1fr 320px;
+  }
+
+  .insights-mega {
+    grid-template-columns: 320px repeat(3, 1fr);
+  }
+
+  .about-mega {
+    grid-template-columns: 320px repeat(3, 1fr);
+  }
+}
+
+/* ==========================================
+   Laptop
+========================================== */
+
+@media (max-width: 1200px) {
+  .header .navbar {
+    padding: 0 20px;
+  }
+
+  .logo img {
+    width: 160px;
+  }
+
+  .nav {
+    gap: 15px;
+  }
+
+  .nav-link {
+    font-size: 14px;
+  }
+
+  .contact-btn {
+    width: 120px;
+
+    height: 42px;
+
+    font-size: 15px;
+  }
+
+  .ai-mega,
+  .services-mega,
+  .industries-mega,
+  .d365-mega {
+    grid-template-columns: 280px 1fr;
+  }
+
+  .ai-right,
+  .services-right,
+  .industries-right,
+  .d365-right {
+    display: none;
+  }
+
+  .insights-mega {
+    grid-template-columns: 280px 1fr 1fr;
+  }
+
+  .about-mega {
+    grid-template-columns: 280px 1fr 1fr;
+  }
+}
+
+/* ==========================================
+   Tablet
+========================================== */
+
+@media (max-width: 992px) {
+  .header {
+    height: 70px;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .actions {
+    display: none;
+  }
+
+  .navbar {
+    justify-content: space-between;
+  }
+
+  .logo img {
+    width: 170px;
+  }
+
+  .ai-mega,
+  .services-mega,
+  .industries-mega,
+  .d365-mega,
+  .insights-mega,
+  .about-mega {
+    position: fixed;
+
+    top: 70px;
+
+    left: 0;
+
+    width: 100%;
+
+    height: calc(100vh - 70px);
+
+    display: block;
+
+    overflow-y: auto;
+  }
+
+  .ai-left,
+  .services-left,
+  .industries-left,
+  .d365-left,
+  .insights-left,
+  .about-left {
+    width: 100%;
+
+    padding: 25px;
+  }
+
+  .ai-center,
+  .ai-right,
+  .services-center,
+  .services-right,
+  .industries-center,
+  .industries-right,
+  .d365-center,
+  .d365-right {
+    width: 100%;
+
+    padding: 25px;
+  }
+
+  .ai-image {
+    height: 220px;
+  }
+}
+
+/* ==========================================
+   Mobile
+========================================== */
+
+@media (max-width: 768px) {
+  .logo img {
+    width: 150px;
+  }
+
+  .ai-left h2,
+  .services-left h2,
+  .industries-left h2,
+  .d365-left h2,
+  .insights-left h2,
+  .about-left h2 {
+    font-size: 28px;
+  }
+
+  .ai-left p,
+  .services-left p,
+  .industries-left p,
+  .d365-left p,
+  .insights-left p,
+  .about-left p {
+    font-size: 15px;
+  }
+
+  .ai-center button,
+  .services-center button,
+  .industries-center button,
+  .d365-center button {
+    font-size: 16px;
+  }
+
+  .ai-right a,
+  .services-right a,
+  .industries-right a,
+  .d365-right a {
+    font-size: 16px;
+  }
+
+  .insight-card {
+    padding: 25px;
+  }
+
+  .about-card {
+    padding: 25px;
+  }
+}
+
+/* ==========================================
+   Small Mobile
+========================================== */
+
+@media (max-width: 576px) {
+  .header {
+    height: 65px;
+  }
+
+  .logo img {
+    width: 130px;
+  }
+
+  .ai-mega,
+  .services-mega,
+  .industries-mega,
+  .d365-mega,
+  .insights-mega,
+  .about-mega {
+    top: 65px;
+
+    height: calc(100vh - 65px);
+  }
+
+  .ai-left,
+  .services-left,
+  .industries-left,
+  .d365-left,
+  .insights-left,
+  .about-left {
+    padding: 18px;
+  }
+
+  .ai-image {
+    height: 180px;
+  }
+
+  .ai-left h2 {
+    font-size: 22px;
+  }
+
+  .ai-center button {
+    font-size: 15px;
+
+    padding: 12px 0;
+  }
+
+  .ai-right a {
+    font-size: 15px;
+
+    padding: 12px 0;
+  }
+}
+
+/* ==========================================
+   Scrollbar
+========================================== */
+
+.ai-mega::-webkit-scrollbar,
+.services-mega::-webkit-scrollbar,
+.industries-mega::-webkit-scrollbar,
+.d365-mega::-webkit-scrollbar,
+.insights-mega::-webkit-scrollbar,
+.about-mega::-webkit-scrollbar {
+  width: 8px;
+}
+
+.ai-mega::-webkit-scrollbar-thumb,
+.services-mega::-webkit-scrollbar-thumb,
+.industries-mega::-webkit-scrollbar-thumb,
+.d365-mega::-webkit-scrollbar-thumb,
+.insights-mega::-webkit-scrollbar-thumb,
+.about-mega::-webkit-scrollbar-thumb {
+  background: #c6c6c6;
+
+  border-radius: 20px;
+}

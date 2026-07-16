@@ -1,0 +1,117 @@
+.about-mega {
+  position: fixed;
+  top: 82px;
+  left: 0;
+  width: 100%;
+  height: calc(100vh - 82px);
+
+  display: grid;
+  grid-template-columns: 34% 66%;
+
+  background: #fff;
+
+  overflow-y: auto;
+
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+
+  z-index: 999;
+}
+
+/* Left */
+
+.about-left {
+  background: #2d3d79;
+  color: #fff;
+  padding: 48px;
+}
+
+.about-image {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 35px;
+}
+
+.about-left h2 {
+  font-size: 22px;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.about-left p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Right */
+
+.about-content {
+  padding: 45px 55px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 55px;
+}
+
+.about-card h3 {
+  font-size: 22px;
+  margin-bottom: 18px;
+  color: #111;
+}
+
+.about-card p {
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.about-card a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  text-decoration: none;
+  color: #0068ff;
+
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.about-card a:hover {
+  text-decoration: underline;
+}
+
+/* Careers occupies second row */
+
+.about-card:last-child {
+  grid-column: 1;
+}
+
+/* Responsive */
+
+@media (max-width: 1200px) {
+  .about-mega {
+    grid-template-columns: 320px 1fr;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+}
+
+@media (max-width: 992px) {
+  .about-mega {
+    display: block;
+  }
+
+  .about-left {
+    padding: 30px;
+  }
+
+  .about-content {
+    padding: 30px;
+  }
+}

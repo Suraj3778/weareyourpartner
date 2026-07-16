@@ -1,0 +1,170 @@
+/* ==========================
+   HERO
+========================== */
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 16, 33, 0.55);
+}
+
+/* ==========================
+   CONTENT
+========================== */
+
+.hero-content {
+  position: absolute;
+
+  left: 0;
+
+  right: 0;
+
+  top: 50%;
+
+  transform: translateY(-42%);
+
+  width: 100%;
+
+  padding: 0 170px;
+
+  color: #fff;
+
+  z-index: 5;
+}
+
+/* Heading */
+
+.hero-text {
+  width: 980px;
+  max-width: 100%;
+  margin-bottom: 40px;
+}
+
+.hero-text h1 {
+  width: 980px;
+  max-width: 100%;
+
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.5px;
+  color: #fff;
+
+  margin: 0;
+
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+/* Microsoft Logo */
+
+.hero-ms-logo {
+  width: 220px;
+
+  display: block;
+
+  margin-bottom: 45px;
+}
+
+/* Bottom */
+
+.hero-bottom {
+  width: 100%;
+}
+
+.hero-progress {
+  width: 100%;
+
+  height: 2px;
+
+  background: rgba(255, 255, 255, 0.3);
+
+  margin-bottom: 28px;
+}
+
+.hero-progress-fill {
+  height: 100%;
+
+  background: #fff;
+}
+
+/* Tabs */
+
+.hero-tabs {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  width: 100%;
+
+  gap: 20px;
+}
+
+.hero-tab {
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  background: none;
+
+  border: none;
+
+  color: #fff;
+
+  cursor: pointer;
+
+  text-align: left;
+}
+
+.hero-tab span {
+  width: 40px;
+
+  height: 40px;
+
+  border: 2px solid white;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+.hero-tab p {
+  font-size: 17px;
+
+  font-weight: 500;
+
+  line-height: 1.4;
+}
+
+.hero-tab.active span {
+  background: white;
+
+  color: #111;
+}
+
+.hero-tab.active p {
+  font-weight: 700;
+}

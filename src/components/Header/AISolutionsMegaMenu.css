@@ -1,0 +1,153 @@
+.ai-mega{
+    position:fixed;
+    top:82px;
+    left:0;
+
+    width:100%;
+    height:calc(100vh - 82px);
+
+    display:grid;
+
+    /* Left | Center | Right */
+    grid-template-columns:520px 520px 1fr;
+
+    background:#fff;
+
+    overflow-y:auto;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+
+    z-index:999;
+}
+.ai-left{
+    background:#2d3d79;
+    padding:40px;
+    color:#fff;
+}
+
+.ai-image{
+    width:100%;
+    height:255px;
+    object-fit:cover;
+    border-radius:8px;
+    margin-bottom:28px;
+}
+
+.ai-left h2{
+    font-size:24px;
+    margin-bottom:18px;
+}
+
+.ai-left p{
+    font-size:16px;
+    line-height:1.8;
+}
+.ai-center{
+    padding:40px;
+    display:flex;
+    flex-direction:column;
+}
+
+.ai-center button{
+    width:100%;
+    height:58px;
+
+    display:flex;
+    align-items:center;
+    justify-content:flex-start;
+
+    gap:6px;
+
+    padding:0 16px;
+
+    border:none;
+    border-radius:6px;
+
+    background:transparent;
+
+    cursor:pointer;
+
+    font-size:18px;
+    font-weight:500;
+
+    color:#222;
+
+    transition:.25s;
+}
+
+.ai-center button span:first-child{
+    flex:none;
+}
+
+.ai-center button svg{
+    font-size:18px;
+    color:#0066ff;
+    margin-left:2px;
+}
+
+.ai-center button:hover{
+    background:#f5f8ff;
+    color:#0066ff;
+}
+
+.ai-center button.active{
+    background:#edf4ff;
+    color:#0066ff;
+}
+.ai-right{
+    border-left:1px solid #ececec;
+
+    padding:40px 50px;
+
+    display:flex;
+    flex-direction:column;
+}
+
+.ai-right a{
+    text-decoration:none;
+    color:#222;
+
+    font-size:18px;
+    font-weight:500;
+
+    padding:17px 0;
+
+    transition:.25s;
+}
+
+.ai-right a:hover{
+    color:#0066ff;
+    padding-left:8px;
+}
+@media (max-width:1400px){
+
+    .ai-mega{
+        grid-template-columns:420px 470px 1fr;
+    }
+
+}
+
+@media (max-width:1200px){
+
+    .ai-mega{
+        grid-template-columns:350px 1fr;
+    }
+
+    .ai-right{
+        display:none;
+    }
+
+}
+
+@media (max-width:992px){
+
+    .ai-mega{
+        display:block;
+    }
+
+    .ai-left,
+    .ai-center{
+        padding:25px;
+    }
+
+}

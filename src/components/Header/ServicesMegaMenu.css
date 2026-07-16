@@ -1,0 +1,201 @@
+.services-mega {
+  position: fixed;
+  top: 82px;
+  left: 0;
+  width: 100%;
+  height: calc(100vh - 82px);
+
+  display: grid;
+  grid-template-columns: 34% 33% 33%;
+
+  background: #fff;
+  overflow-y: auto;
+
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+
+  z-index: 999;
+}
+
+/* ======================
+   Left
+====================== */
+
+.services-left {
+  background: #2d3d79;
+  padding: 48px;
+  color: #fff;
+}
+
+.services-image {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 35px;
+}
+
+.services-left h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.services-left p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* ======================
+   Center
+====================== */
+
+.services-center {
+  padding: 45px 55px;
+  border-right: 1px solid #ececec;
+  display: flex;
+  flex-direction: column;
+}
+
+.services-center button {
+  width: 100%;
+  height: 58px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 18px;
+
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  font-size: 18px;
+  font-weight: 500;
+  color: #222;
+
+  text-align: left;
+
+  transition: all .25s ease;
+}
+
+.services-center button span:first-child {
+  flex: 1;
+  text-align: left;
+}
+
+.services-center button span:last-child {
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.services-center button:hover {
+  background: #f5f8ff;
+  color: #0066ff;
+}
+
+.services-center button.active {
+  background: #edf4ff;
+  color: #0066ff;
+  font-weight: 600;
+}
+
+/* ======================
+   Right
+====================== */
+
+.services-right {
+  padding: 45px 55px;
+  display: flex;
+  flex-direction: column;
+}
+
+.services-right a {
+  display: block;
+  padding: 16px 0;
+
+  text-decoration: none;
+
+  font-size: 18px;
+  font-weight: 500;
+  color: #222;
+
+  transition: .25s;
+}
+
+.services-right a:hover {
+  color: #0066ff;
+  padding-left: 8px;
+}
+
+/* ======================
+   Scrollbar
+====================== */
+
+.services-mega::-webkit-scrollbar {
+  width: 8px;
+}
+
+.services-mega::-webkit-scrollbar-thumb {
+  background: #bdbdbd;
+  border-radius: 20px;
+}
+
+/* ======================
+   Responsive
+====================== */
+
+@media (max-width: 1400px) {
+
+  .services-mega {
+    grid-template-columns: 320px 1fr 320px;
+  }
+
+  .services-center,
+  .services-right {
+    padding: 35px;
+  }
+
+}
+
+@media (max-width: 1200px) {
+
+  .services-mega {
+    grid-template-columns: 300px 1fr;
+  }
+
+  .services-right {
+    display: none;
+  }
+
+}
+
+@media (max-width: 992px) {
+
+  .services-mega {
+    display: block;
+    overflow-y: auto;
+  }
+
+  .services-left {
+    padding: 30px;
+  }
+
+  .services-center {
+    padding: 30px;
+  }
+
+}
+
+.arrow{
+    margin-left:12px;
+    font-size:18px;
+    transition:.3s;
+}
+
+button:hover .arrow,
+button.active .arrow{
+    transform:translateX(6px);
+}

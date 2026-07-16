@@ -1,0 +1,255 @@
+/* ==========================================
+   Overlay
+========================================== */
+
+.drawer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(2px);
+  z-index: 9998;
+}
+
+/* ==========================================
+   Vertical Tab
+========================================== */
+
+.touch-tab {
+  position: fixed;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  width: 60px;
+  height: 180px;
+
+  background: #2d3d79;
+  border-radius: 12px 0 0 12px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  color: #fff;
+  cursor: pointer;
+
+  box-shadow: -5px 8px 20px rgba(0, 0, 0, 0.25);
+
+  transition:
+    right 0.35s ease,
+    background 0.3s;
+
+  z-index: 10001;
+}
+
+.touch-tab:hover {
+  background: #354690;
+}
+
+.touch-tab.active {
+  right: 400px;
+}
+
+.touch-icon {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.touch-tab span {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* ==========================================
+   Drawer
+========================================== */
+
+.contact-drawer {
+  position: fixed;
+
+  top: 50%;
+  right: -400px;
+
+  transform: translateY(-50%);
+
+  width: 400px;
+  min-height: 560px;
+
+  background: #2d3d79;
+
+  border-radius: 14px 0 0 14px;
+
+  padding: 28px;
+
+  box-shadow: -10px 15px 35px rgba(0, 0, 0, 0.28);
+
+  transition: right 0.35s ease;
+
+  z-index: 10000;
+}
+
+.contact-drawer.open {
+  right: 0;
+}
+
+/* ==========================================
+   Header
+========================================== */
+
+.drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.drawer-header h2 {
+  color: #fff;
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.drawer-header button {
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-size: 34px;
+}
+
+/* ==========================================
+   Form
+========================================== */
+
+.row {
+  display: flex;
+  gap: 15px;
+}
+
+.input-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  color: #fff;
+  font-size: 15px;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+
+  background: transparent;
+
+  border: 1px solid rgba(255, 255, 255, 0.45);
+
+  border-radius: 6px;
+
+  color: #fff;
+
+  padding: 14px;
+
+  font-size: 15px;
+
+  outline: none;
+
+  transition: 0.3s;
+}
+
+.input-group input::placeholder,
+.input-group textarea::placeholder {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+  border-color: #1e90ff;
+}
+
+.input-group textarea {
+  resize: none;
+  min-height: 170px;
+}
+
+/* ==========================================
+   Button
+========================================== */
+
+.submit-btn {
+  width: 100%;
+  height: 56px;
+
+  border: none;
+  border-radius: 6px;
+
+  background: #0b8eff;
+
+  color: #fff;
+
+  font-size: 20px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #0078ec;
+}
+
+/* ==========================================
+   Scrollbar
+========================================== */
+
+.contact-drawer::-webkit-scrollbar {
+  width: 6px;
+}
+
+.contact-drawer::-webkit-scrollbar-thumb {
+  background: #5b6eb5;
+  border-radius: 20px;
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media (max-width: 768px) {
+  .contact-drawer {
+    width: 100%;
+    height: 100%;
+    min-height: 100%;
+    top: 0;
+    right: -100%;
+    transform: none;
+    border-radius: 0;
+    padding: 24px;
+    overflow: auto;
+  }
+
+  .contact-drawer.open {
+    right: 0;
+  }
+
+  .touch-tab.active {
+    right: 0;
+  }
+
+  .row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .touch-tab {
+    height: 170px;
+  }
+}

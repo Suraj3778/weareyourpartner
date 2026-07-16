@@ -1,0 +1,190 @@
+.d365-mega {
+  position: fixed;
+  top: 82px;
+  left: 0;
+  width: 100%;
+  height: calc(100vh - 82px);
+
+  display: grid;
+  grid-template-columns: 34% 33% 33%;
+
+  background: #fff;
+  overflow-y: auto;
+
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+
+  z-index: 999;
+}
+
+/* ======================
+   Left
+====================== */
+
+.d365-left {
+  background: #2d3d79;
+  padding: 48px;
+  color: #fff;
+}
+
+.d365-image {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 35px;
+}
+
+.d365-left h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.d365-left p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* ======================
+   Center
+====================== */
+
+.d365-center {
+  padding: 45px 55px;
+  border-right: 1px solid #ececec;
+  display: flex;
+  flex-direction: column;
+}
+
+.d365-center button {
+  width: 100%;
+  height: 58px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 18px;
+
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  font-size: 18px;
+  font-weight: 500;
+  color: #222;
+
+  text-align: left;
+
+  transition: all .25s ease;
+}
+
+.d365-center button span:first-child {
+  flex: 1;
+  text-align: left;
+}
+
+.d365-center button span:last-child {
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.d365-center button:hover {
+  background: #f5f8ff;
+  color: #0066ff;
+}
+
+.d365-center button.active {
+  background: #edf4ff;
+  color: #0066ff;
+  font-weight: 600;
+}
+
+/* ======================
+   Right
+====================== */
+
+.d365-right {
+  padding: 45px 55px;
+  display: flex;
+  flex-direction: column;
+}
+
+.d365-right a {
+  display: block;
+  padding: 16px 0;
+
+  text-decoration: none;
+
+  font-size: 18px;
+  font-weight: 500;
+  color: #222;
+
+  transition: .25s;
+}
+
+.d365-right a:hover {
+  color: #0066ff;
+  padding-left: 8px;
+}
+
+/* ======================
+   Scrollbar
+====================== */
+
+.d365-mega::-webkit-scrollbar {
+  width: 8px;
+}
+
+.d365-mega::-webkit-scrollbar-thumb {
+  background: #bdbdbd;
+  border-radius: 20px;
+}
+
+/* ======================
+   Responsive
+====================== */
+
+@media (max-width: 1400px) {
+
+  .d365-mega {
+    grid-template-columns: 320px 1fr 320px;
+  }
+
+  .d365-center,
+  .d365-right {
+    padding: 35px;
+  }
+
+}
+
+@media (max-width: 1200px) {
+
+  .d365-mega {
+    grid-template-columns: 300px 1fr;
+  }
+
+  .d365-right {
+    display: none;
+  }
+
+}
+
+@media (max-width: 992px) {
+
+  .d365-mega {
+    display: block;
+    overflow-y: auto;
+  }
+
+  .d365-left {
+    padding: 30px;
+  }
+
+  .d365-center {
+    padding: 30px;
+  }
+
+}

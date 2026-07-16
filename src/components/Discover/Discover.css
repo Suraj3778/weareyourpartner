@@ -1,0 +1,119 @@
+.discover {
+  position: relative;
+  height: 500px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.discover-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(10, 12, 70, 0.88),
+    rgba(8, 88, 180, 0.7)
+  );
+}
+
+.discover-container {
+  width: 1450px;
+  max-width: 92%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.discover-content {
+  max-width: 650px;
+  color: #fff;
+  text-align: left;
+}
+
+.discover-content h1 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.discover-content h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 35px;
+  text-align: left;
+}
+
+.discover-content p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 40px;
+  color: #f3f3f3;
+  text-align: left;
+}
+
+.discover-content button {
+  width: 180px;
+  height: 45px;
+  border: none;
+  border-radius: 8px;
+  background: #0b7cff;
+  color: #fff;
+  font-size: 24px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.35s;
+}
+
+.discover-content button:hover {
+  background: #fff;
+  color: #0b66ff;
+}
+
+.discover-logo {
+  width: 320px;
+  opacity: 0.18;
+  user-select: none;
+  pointer-events: none;
+}
+
+@media (max-width: 992px) {
+  .discover {
+    height: 420px;
+  }
+
+  .discover-container {
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start; /* Left align */
+    text-align: left;
+  }
+
+  .discover-content {
+    text-align: left;
+  }
+
+  .discover-content h1 {
+    font-size: 42px;
+    text-align: left;
+  }
+
+  .discover-content h3 {
+    font-size: 22px;
+    text-align: left;
+  }
+
+  .discover-content p {
+    font-size: 18px;
+    text-align: left;
+  }
+
+  .discover-logo {
+    display: none;
+  }
+}

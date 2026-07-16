@@ -1,0 +1,478 @@
+/* ==========================================
+   SERVICES SHOWCASE
+========================================== */
+
+.services-showcase {
+  width: 100%;
+  height: 520px;
+  display: flex;
+  overflow: hidden;
+  background: #fff;
+}
+
+/* ==========================================
+   CARD
+========================================== */
+
+.service-card {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+  cursor: pointer;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  transition: flex 0.55s ease;
+}
+
+/* ==========================================
+   OVERLAY
+========================================== */
+
+.service-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 28, 70, 0.55);
+  transition: 0.35s;
+}
+
+.service-card:hover .service-overlay {
+  background: rgba(15, 28, 70, 0.38);
+}
+
+/* ==========================================
+   CONTENT
+========================================== */
+
+.service-content {
+  position: absolute;
+  inset: 0;
+
+  opacity: 0;
+  visibility: hidden;
+
+  transition: 0.35s;
+}
+
+.service-card.active .service-content {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ==========================================
+   FEATURE
+========================================== */
+
+.feature {
+  position: absolute;
+
+  width: 220px;
+
+  color: #fff;
+
+  font-size: 18px;
+
+  font-weight: 600;
+
+  line-height: 1.45;
+
+  text-transform: uppercase;
+}
+
+/* ==========================================
+   IMAGE TITLE
+========================================== */
+
+.image-title {
+  position: absolute;
+
+  left: 30px;
+
+  bottom: 30px;
+
+  color: #fff;
+
+  font-size: 20px;
+
+  font-weight: 700;
+
+  z-index: 20;
+
+  transition: 0.35s;
+}
+
+.service-card.active .image-title {
+  opacity: 0;
+}
+
+/* ==========================================
+   COLLAPSED TITLE
+========================================== */
+
+.vertical-name {
+  position: absolute;
+
+  left: 50%;
+
+  bottom: 35px;
+
+  transform: translateX(-50%) rotate(-90deg);
+
+  color: #fff;
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  opacity: 0;
+
+  transition: 0.35s;
+}
+
+.services-showcase:hover .service-card:not(.active) .vertical-name {
+  opacity: 1;
+}
+
+/* ==========================================
+   FEATURE POSITIONS
+========================================== */
+
+.top-left {
+  left: 70px;
+  top: 85px;
+}
+
+.left {
+  left: 70px;
+  top: 220px;
+}
+
+.bottom-left {
+  left: 70px;
+  bottom: 80px;
+}
+
+.top-right {
+  right: 70px;
+  top: 85px;
+  text-align: right;
+}
+
+.right {
+  right: 70px;
+  top: 220px;
+  text-align: right;
+}
+
+.bottom-right {
+  right: 70px;
+  bottom: 80px;
+  text-align: right;
+}
+
+/* ==========================================
+   ANIMATION
+========================================== */
+
+.service-card {
+  transition:
+    flex 0.55s ease,
+    transform 0.35s ease;
+}
+
+.service-content > * {
+  opacity: 0;
+  transform: translateY(15px);
+  transition: 0.35s;
+}
+
+.service-card.active .service-content > * {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.top-left {
+  transition-delay: 0.15s;
+}
+
+.top-right {
+  transition-delay: 0.2s;
+}
+
+.left {
+  transition-delay: 0.25s;
+}
+
+.right {
+  transition-delay: 0.3s;
+}
+
+.bottom-left {
+  transition-delay: 0.35s;
+}
+
+.bottom-right {
+  transition-delay: 0.4s;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+.services-showcase::-webkit-scrollbar {
+  display: none;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 1400px) {
+  .feature {
+    width: 180px;
+    font-size: 16px;
+  }
+
+  .top-left,
+  .left,
+  .bottom-left {
+    left: 40px;
+  }
+
+  .top-right,
+  .right,
+  .bottom-right {
+    right: 40px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .services-showcase {
+    height: 480px;
+  }
+  .feature {
+    width: 150px;
+    font-size: 14px;
+  }
+
+  .top-left {
+    top: 80px;
+  }
+
+  .left {
+    top: 190px;
+  }
+
+  .bottom-left {
+    bottom: 70px;
+  }
+
+  .top-right {
+    top: 80px;
+  }
+
+  .right {
+    top: 190px;
+  }
+
+  .bottom-right {
+    bottom: 70px;
+  }
+}
+
+@media (max-width: 992px) {
+  .services-showcase {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .service-card,
+  .service-card.active {
+    flex: none !important;
+    min-height: 260px;
+  }
+
+  .service-card.active {
+    min-height: 520px;
+  }
+
+  .vertical-name {
+    display: none;
+  }
+
+  .image-title {
+    left: 25px;
+    bottom: 25px;
+    font-size: 18px;
+  }
+
+  .service-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 35px;
+  }
+
+  .feature {
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+    bottom: auto;
+    width: 100%;
+    text-align: left;
+    margin-bottom: 18px;
+  }
+}
+
+/* ======================================
+   CENTER HEADING
+====================================== */
+
+.service-heading {
+  position: absolute;
+
+  inset: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  pointer-events: none;
+
+  z-index: 10;
+}
+
+/* ======================================
+   ICON
+====================================== */
+
+.center-icon {
+  font-size: 42px;
+
+  color: #fff;
+
+  margin-bottom: 28px;
+
+  animation: fadeUp 0.45s ease;
+}
+
+/* ======================================
+   TITLE
+====================================== */
+
+.service-heading h2 {
+  color: #fff;
+
+  font-size:40px;
+
+  font-weight: 700;
+
+  text-transform: uppercase;
+
+  line-height: 1.05;
+
+  text-align: center;
+
+  max-width: 760px;
+
+  margin: 0;
+
+  animation: fadeUp 0.55s ease;
+}
+
+/* ======================================
+   FEATURE TEXT
+====================================== */
+
+.feature {
+  position: absolute;
+
+  width: 230px;
+
+  color: #fff;
+
+  font-size: 19px;
+
+  font-weight: 600;
+
+  line-height: 1.45;
+
+  text-transform: uppercase;
+
+  z-index: 12;
+}
+
+/* LEFT */
+
+.top-left {
+  left: 60px;
+  top: 80px;
+}
+
+.left {
+  left: 45px;
+  top: 210px;
+}
+
+.bottom-left {
+  left: 45px;
+  bottom: 75px;
+}
+
+/* RIGHT */
+
+.top-right {
+  right: 60px;
+  top: 80px;
+  text-align: right;
+}
+
+.right {
+  right: 45px;
+  top: 210px;
+  text-align: right;
+}
+
+.bottom-right {
+  right: 45px;
+  bottom: 75px;
+  text-align: right;
+}
+
+/* Default state */
+.service-card{
+    flex:1;
+    transition:flex .55s ease;
+}
+
+/* When a card is active */
+.service-card.active{
+    flex:5;
+}
+
+/* Other cards shrink only if one card is active */
+.services-showcase.has-active .service-card:not(.active){
+    flex:.6;
+}
